@@ -30,3 +30,7 @@ Examples:
 ## Strings and limits
 
 Strings are decoded and re-encoded with HTML escaping disabled. Non-ASCII text is emitted as UTF-8. The tool processes one top-level value and rejects trailing JSON tokens.
+
+## Duplicate keys
+
+The decoder keeps the last value for a repeated key. This matches common webhook parsers, but canonicalization is not a duplicate-detection pass.
